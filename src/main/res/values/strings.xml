@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">LuxeVistaResort</string>
+    <string name="create_account">Create Account</string>
+    <string name="full_name">Full Name</string>
+    <string name="email">Email</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="offer_1">"\n            • Romantic Spa Packages – 30% off for couples!\n            • Free breakfast for 3+ night stays\n            • Honeymoon Suite Upgrades Available\n        "</string>
+    <string name="offer_2"><![CDATA["\n            • Sunset Beach Tours – Daily at 5 PM\n            • Jet Ski & Parasailing Rentals nearby\n            • Recommended Dining: Ocean Grill, Bamboo Shack, Seaside Bistro\n        "]]></string>
+    <string name="offer_3"><![CDATA["\n            Stay informed on:\n            • Hotel events & live music nights\n            • Flash discounts on room upgrades\n            • Poolside service & menu updates\n \n \n \n \n"]]></string>
+    <string name="luxe_vista_resort">Luxe Vista Resort</string>
+</resources>
